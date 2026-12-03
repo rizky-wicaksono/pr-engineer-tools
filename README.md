@@ -16,7 +16,7 @@ All tools are on one page too: **[rizky-wicaksono.github.io/tools](https://rizky
 ## How they are built
 
 - **Your files stay with you.** The web tools run in your browser tab and upload nothing; most block all network requests with a Content Security Policy. News Clipper runs on your own Mac.
-- **English and Bahasa Indonesia.** Every tool has both interfaces.
+- **English and Bahasa Indonesia.** Metadata Cleaner, QR Code Generator and News Clipper have both interfaces; the guides on the site come in both languages.
 - **No sign-up, no watermark, no expiry.**
 - **No AI where a simple rule is enough.** Results are predictable and you can check them.
 - **Plain code.** No build step and no framework, so each tool is easy to read, copy and host yourself.
